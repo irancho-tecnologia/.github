@@ -19,6 +19,9 @@ Se não houver, escreva "Nenhum, mudança isolada". -->
 ## Como testar
 - [ ] 
 
+## Screenshots/GIFs
+<!-- Opcional. Para mudanças visuais, mostre o antes e o depois. Apague a seção se não se aplicar. -->
+
 ## Riscos e rollout
 <!-- Migrations, compatibilidade com versões antigas do app, feature flags, ordem de deploy.
 Escreva "Nenhum" se não houver. -->
